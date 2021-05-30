@@ -9,4 +9,4 @@
 
 
 # Low Fidelity Prototype (Sketsa) Aplikasi:
-![](![KESELURUHAN](https://user-images.githubusercontent.com/83162066/120105005-be297380-c189-11eb-8c25-1723ad2d0e24.png))
+https://user-images.githubusercontent.com/83162066/120105005-be297380-c189-11eb-8c25-1723ad2d0e24.png
